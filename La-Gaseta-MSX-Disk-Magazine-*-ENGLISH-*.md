@@ -78,3 +78,13 @@ Play, chat, make groups and parties in Habitica.
 
 When we go to github-rpg ( https://github.com/danielbe1/github-rpg ), What we have to do is press the violet button that says: Deploy To Heroku.
 The explanation of the steps in the web itself is concise and detailed. However it can be difficult when it has never been done. I enclose all of the images to facilitate the configuration task.
+
+![github webhooks](https://user-images.githubusercontent.com/8030381/41729391-59f6541e-7579-11e8-9ff7-1534bf3e4e8c.jpg)
+
+![github webhooks](https://user-images.githubusercontent.com/8030381/41729409-63e4253c-7579-11e8-958c-d75fa88436e0.jpg)
+
+![heroku github](https://user-images.githubusercontent.com/8030381/41729425-6a641e8a-7579-11e8-828e-3b970d26aa72.jpg)
+
+![heroku github-rpg](https://user-images.githubusercontent.com/8030381/41729434-71c61106-7579-11e8-91a0-8df11ffd14ee.jpg)
+
+![heroku github-rpg](https://user-images.githubusercontent.com/8030381/41729450-8144935a-7579-11e8-8056-8c085aecb8e5.jpg)
