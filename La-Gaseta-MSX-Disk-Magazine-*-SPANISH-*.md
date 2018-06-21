@@ -73,7 +73,7 @@ Jugar, chatear, hacer grupos y fiestas en Habitica.
 
 
 
-**SERVEI github-rpg i DEPLOY TO HEROKU**
+**SERVICIO github-rpg y DEPLOY TO HEROKU**
 
 Cuando vamos a github-rpg ( https://github.com/danielbe1/github-rpg ), lo que tenemos que hacer es pulsar el botón violeta que dice: Deploy To Heroku.
 La explicación de los pasos en la propia web es concisa y detallada. No obstante puede ser difícil cuando no se ha hecho nunca. Os adjunto todo de imágenes para facilitar la tarea de configuración.
