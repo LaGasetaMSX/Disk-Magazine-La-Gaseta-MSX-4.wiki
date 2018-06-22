@@ -88,3 +88,5 @@ The explanation of the steps in the web itself is concise and detailed. However 
 ![heroku github-rpg](https://user-images.githubusercontent.com/8030381/41729434-71c61106-7579-11e8-91a0-8df11ffd14ee.jpg)
 
 ![heroku github-rpg](https://user-images.githubusercontent.com/8030381/41729450-8144935a-7579-11e8-8056-8c085aecb8e5.jpg)
+
+![habitica](https://user-images.githubusercontent.com/8030381/41764914-d23cda2c-7602-11e8-9cf5-8bf183c16532.jpg)
